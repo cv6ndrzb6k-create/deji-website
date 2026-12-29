@@ -5,50 +5,92 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Deji Website</title>
 <style>
+* {
+  box-sizing: border-box;
+}
 body {
   margin: 0;
   font-family: Arial, sans-serif;
-  background: #f4f4f4;
-  text-align: center;
+  background: #f1f5f9;
+  color: #1e293b;
 }
 header {
   background: #111827;
   color: white;
-  padding: 35px 15px;
+  text-align: center;
+  padding: 55px 20px;
 }
-h1 { font-size: 32px; }
+header h1 {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+nav {
+  background: #1e293b;
+  padding: 16px;
+  text-align: center;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 12px;
+  font-weight: bold;
+}
 section {
   background: white;
-  margin: 20px;
-  padding: 25px;
-  border-radius: 12px;
+  margin: 25px 15px;
+  padding: 35px 20px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 3px 12px #00000010;
 }
-button {
-  background: #111827;
+section h2 {
+  color: #2563eb;
+}
+.button {
+  display: inline-block;
+  background: #2563eb;
   color: white;
   padding: 14px 25px;
-  border: none;
   border-radius: 8px;
+  text-decoration: none;
+  margin-top: 10px;
 }
 footer {
   background: #111827;
   color: white;
-  padding: 20px;
+  text-align: center;
+  padding: 25px;
+  margin-top: 30px;
 }
 </style>
 </head>
 <body>
 <header>
-<h1>Welcome to Deji Website</h1>
-<p>Official Website of Deji</p>
+<h1>Deji Website</h1>
+<p>Welcome to my official website</p>
 </header>
-<section>
-<h2>About Us</h2>
-<p>Welcome to my website! Thanks for visiting.</p>
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="home">
+<h2>Welcome!</h2>
+<p>Welcome to Deji Website. Explore and discover more.</p>
 </section>
-<section>
+<section id="about">
+<h2>About Me</h2>
+<p>This is my personal website. Thank you for visiting!</p>
+</section>
+<section id="gallery">
+<h2>Gallery</h2>
+<p>My pictures and favourite moments will appear here.</p>
+</section>
+<section id="contact">
 <h2>Contact</h2>
-<p>Thank you for visiting Deji Website.</p>
+<p>Thanks for visiting Deji Website.</p>
+<a class="button" href="mailto:hello@example.com">Contact Me</a>
 </section>
 <footer>
 <p>© 2026 Deji Website. All rights reserved.</p>
